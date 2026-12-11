@@ -1,4 +1,4 @@
-# LangSmith — Important Points
+# LangSmith + LLM OBSERVABILITY
 
 Short, simple version of the full revision notes. Nothing left out, just easier to read.
 
